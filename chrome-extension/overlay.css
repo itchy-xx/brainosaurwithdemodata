@@ -1,0 +1,118 @@
+/* overlay.css */
+
+#brainosaur-distraction-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #a3b18a;
+  backdrop-filter: blur(4px);
+  z-index: 2147483647;
+  /* Maximum possible z-index */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+#brainosaur-distraction-overlay.visible {
+  opacity: 1;
+}
+
+#brainosaur-prompt-container {
+  background: #a3b18a;
+  border: 2px solid #7f9470;
+  border-radius: 24px;
+  padding: 48px;
+  box-shadow: 0 18px 36px rgba(62, 82, 58, 0.28);
+  text-align: center;
+  max-width: 500px;
+  width: 90%;
+  transform: translateY(20px);
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+#brainosaur-distraction-overlay.visible #brainosaur-prompt-container {
+  transform: translateY(0);
+}
+
+.brainosaur-title {
+  color: #233321;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  letter-spacing: -0.5px;
+}
+
+.brainosaur-subtitle {
+  color: #31452d;
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0 0 32px 0;
+}
+
+.brainosaur-mascot-wrap {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brainosaur-dino-video {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 2px solid #7f9470;
+  background: #9aad86;
+}
+
+.brainosaur-button-group {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.brainosaur-btn {
+  padding: 12px 32px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.brainosaur-btn-primary {
+  background: #31452d;
+  color: #eef5e8;
+  box-shadow: 0 4px 14px 0 rgba(35, 51, 33, 0.35);
+}
+
+.brainosaur-btn-primary:hover {
+  background: #233321;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(35, 51, 33, 0.35);
+}
+
+.brainosaur-btn-secondary {
+  background: #dce7cf;
+  color: #233321;
+  border: 1px solid #7f9470;
+}
+
+.brainosaur-btn-secondary:hover {
+  background: #cfdcbc;
+  transform: translateY(-2px);
+}
+
+.brainosaur-hidden {
+  display: none !important;
+}
